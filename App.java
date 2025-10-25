@@ -1,4 +1,4 @@
-import com.reservation.myapp.Main;
+import com.Main;
 
 public class App {
     public static void main(String[] args) throws Exception {

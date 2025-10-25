@@ -1,4 +1,4 @@
-package com.reservation.myapp;
+package com;
 
 public class Bus {
     private int busNum;
